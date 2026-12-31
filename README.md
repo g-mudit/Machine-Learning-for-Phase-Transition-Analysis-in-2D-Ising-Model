@@ -98,7 +98,7 @@ pip install numpy pandas matplotlib scipy scikit-learn torch jupyter
 1. Clone this repository:
 
    ```bash
-   git clone [https://github.com/g-mudit/Machine-Learning-for-Phase-Transition-Analysis-in-2D-Ising-Model.git](https://github.com/g-mudit/Machine-Learning-for-Phase-Transition-Analysis-in-2D-Ising-Model.git)
+   git clone https://github.com/g-mudit/Machine-Learning-for-Phase-Transition-Analysis-in-2D-Ising-Model.git
    cd Machine-Learning-for-Phase-Transition-Analysis-in-2D-Ising-Model
    ```
 
